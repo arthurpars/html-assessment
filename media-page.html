@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Media Page</title>
+</head>
+<body>
+
+    <h1>Media Page</h1>
+
+    <h2>Image</h2>
+    <img 
+        src="https://images.unsplash.com/photo-1611605698335-8b1569810432"
+        alt="A logo of Twitter"
+        width="400"
+    >
+
+    <h2>Responsive Image (Picture)</h2>
+    <picture>
+        <!-- Large screens -->
+        <source 
+            srcset="https://images.unsplash.com/photo-1518779578993-ec3579fee39f?w=1200"
+            media="(min-width: 800px)"
+        >
+
+        <!-- Default / small screens -->
+        <img 
+            src="https://images.unsplash.com/photo-1518779578993-ec3579fee39f?w=600"
+            alt="French food"
+            width="400"
+        >
+    </picture>
+
+    <h2>YouTube Video</h2>
+        <iframe width="560" height="315" src="https://www.youtube.com/embed/qz0aGYrrlhU?si=BaiWZGG4YGf05sEw" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+
+    <h2>Map</h2>
+
+    <iframe
+        src="https://www.google.com/maps?q=Yerevan+Mashtots+8&output=embed"
+        width="560"
+        height="315">
+    </iframe>
+
+</body>
+</html>

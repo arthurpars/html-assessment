@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Tech Article</title>
+  </head>
+  <body>
+    <header>
+      <h1>Tech Notes Daily</h1>
+    </header>
+
+    <nav aria-label="Primary navigation">
+      <ul>
+        <li><a href="#">Home</a></li>
+        <li><a href="#">Articles</a></li>
+        <li><a href="#">Tutorials</a></li>
+        <li><a href="#">Contact</a></li>
+      </ul>
+    </nav>
+
+    <main>
+      <article>
+        <header>
+          <h2>Why Semantic HTML Matters</h2>
+          <p>By <strong>Artur Parsadanyan</strong></p>
+        </header>
+
+        <p>
+          Semantic HTML uses meaningful tags like <code>&lt;header&gt;</code>,
+          <code>&lt;main&gt;</code>, <code>&lt;article&gt;</code>, and
+          <code>&lt;footer&gt;</code> to describe the structure of a page.
+        </p>
+
+        <p>
+          This improves accessibility because screen readers and assistive technologies
+          can better understand what each part of the page represents.
+        </p>
+
+        <p>
+          It also helps with maintainability: developers can read the HTML and quickly
+          understand the layout without relying on class names everywhere.
+        </p>
+      </article>
+
+      <section aria-labelledby="related-articles-title">
+        <h2 id="related-articles-title">Related Articles</h2>
+        <ul>
+          <li><a href="#">HTML Basics: Tags You Use Every Day</a></li>
+          <li><a href="#">Accessibility Tips for Beginners</a></li>
+          <li><a href="#">Clean Page Structure with Semantic Elements</a></li>
+        </ul>
+      </section>
+    </main>
+
+    <footer>
+      <p>&copy; 2026 Tech Notes Daily. All rights reserved.</p>
+    </footer>
+  </body>
+</html>
